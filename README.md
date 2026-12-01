@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="img/logo-doce-encanto.png" alt="Logo da Confeitaria Doce Encanto" width="160">
 
@@ -49,10 +49,10 @@ Ele é feito só com **HTML5 e CSS3**, sem frameworks e sem JavaScript, e funcio
 
 <table>
   <tr>
-    <td align="center"><b>Início</b><br><img src="img/prints/index-mobile.jpg" alt="Página Início no celular" width="200"></td>
-    <td align="center"><b>Cardápio</b><br><img src="img/prints/cardapio-mobile.jpg" alt="Página Cardápio no celular" width="200"></td>
-    <td align="center"><b>Sobre</b><br><img src="img/prints/sobre-mobile.jpg" alt="Página Sobre e Localização no celular" width="200"></td>
-    <td align="center"><b>Contato</b><br><img src="img/prints/contato-mobile.jpg" alt="Página Contato e Encomendas no celular" width="200"></td>
+    <td align="center" valign="top" width="25%"><b>Início</b><br><img src="img/prints/index-mobile.jpg" alt="Página Início no celular" width="180"></td>
+    <td align="center" valign="top" width="25%"><b>Cardápio</b><br><img src="img/prints/cardapio-mobile.jpg" alt="Página Cardápio no celular" width="180"></td>
+    <td align="center" valign="top" width="25%"><b>Sobre</b><br><img src="img/prints/sobre-mobile.jpg" alt="Página Sobre e Localização no celular" width="180"></td>
+    <td align="center" valign="top" width="25%"><b>Contato</b><br><img src="img/prints/contato-mobile.jpg" alt="Página Contato e Encomendas no celular" width="180"></td>
   </tr>
 </table>
 
